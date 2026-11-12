@@ -48,6 +48,7 @@ int main(){
     if(window == NULL){
         std::cout << "Failed to create window" << std::endl;
         glfwTerminate();
+        
         return -1;
     }
     glfwMakeContextCurrent(window);
