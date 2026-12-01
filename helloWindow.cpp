@@ -99,13 +99,19 @@ int main(){
     unsigned int fragmentShader,seaFragmentShader;
     unsigned int shaderProgram,seaShaderProgram;
     unsigned int seed;
-    int contSize;
+    int contSize,detLevel;
     int success;
     char infoLog[512];
     string filename;
     objData obj;
-    cout<<"Inserte archivo a leer"<<endl;
-    cin>>filename;
+    cout<<"Nivel de detalle (1-3)"<<endl;
+    cin>>detLevel;
+    if(detLevel==1)
+    filename = "sphere.obj";
+    else if(detLevel==2)
+    filename = "sphere2.obj";
+    else if(detLevel==3)
+    filename = "sphere3.obj";
     cout<<"Semilla:"<<endl;
     cin>>seed;
     cout<<"Tamaño de continentes: (1 a 5)"<<endl;
