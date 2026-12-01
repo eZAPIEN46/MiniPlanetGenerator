@@ -12,6 +12,5 @@ struct objData{
 };
 
 void modelReader_readFile(const std::string& filename, objData& obj);
-void printVertices(const objData& obj);
 
 #endif

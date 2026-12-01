@@ -10,8 +10,8 @@
                 "-g",
                 "${file}",
                 "${workspaceFolder}/glad.c",
-
                 "${workspaceFolder}/modelReader.cpp",
+                "${workspaceFolder}/perlinNoise.cpp",
                 "-o",
                 "${fileDirname}/${fileBasenameNoExtension}",
                 "-I${workspaceFolder}/include",
